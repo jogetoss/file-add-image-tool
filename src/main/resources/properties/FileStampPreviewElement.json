@@ -1,0 +1,203 @@
+[
+    {
+        "title": "@@org.joget.marketplace.FileAddImageTool.element.config@@",
+        "properties": [
+            {
+                "label": "@@org.joget.marketplace.FileAddImageTool.element.general@@",
+                "type": "header"
+            },
+            {
+                "name": "id",
+                "label": "@@org.joget.marketplace.FileAddImageTool.element.id@@",
+                "type": "textfield",
+                "required": "True",
+                "regex_validation": "^[a-zA-Z0-9_]+$",
+                "validation_message": "@@org.joget.marketplace.FileAddImageTool.element.id.invalid@@"
+            },
+            {
+                "name": "label",
+                "label": "@@org.joget.marketplace.FileAddImageTool.element.fieldLabel@@",
+                "type": "textfield",
+                "value": "@@org.joget.marketplace.FileAddImageTool.element.label@@"
+            },
+            {
+                "name": "sourceFileFieldId",
+                "label": "@@org.joget.marketplace.FileAddImageTool.element.sourceFileFieldId@@",
+                "type": "textfield",
+                "required": "True",
+                "description": "@@org.joget.marketplace.FileAddImageTool.element.sourceFileFieldId.desc@@"
+            },
+            {
+                "label": "@@org.joget.marketplace.FileAddImageTool.element.imageGroup@@",
+                "type": "header"
+            },
+            {
+                "name": "addImage",
+                "label": "@@org.joget.marketplace.FileAddImageTool.addImage@@",
+                "type": "checkbox",
+                "value": "true",
+                "options": [
+                    {
+                        "value": "true",
+                        "label": ""
+                    }
+                ]
+            },
+            {
+                "name": "sourceImgFormDefId",
+                "label": "@@org.joget.marketplace.FileAddImageTool.sourceImgFormDefId@@",
+                "type": "selectbox",
+                "options_ajax": "[CONTEXT_PATH]/web/json/console/app[APP_PATH]/forms/options",
+                "control_field": "addImage",
+                "control_value": "true"
+            },
+            {
+                "name": "sourceImgFieldId",
+                "label": "@@org.joget.marketplace.FileAddImageTool.sourceImgFieldId@@",
+                "type": "selectbox",
+                "options_ajax_on_change": "formDefId:sourceImgFormDefId",
+                "options_ajax": "[CONTEXT_PATH]/web/json/console/app[APP_PATH]/form/columns/options",
+                "control_field": "addImage",
+                "control_value": "true"
+            },
+            {
+                "name": "sourceImgRecordId",
+                "label": "@@org.joget.marketplace.FileAddImageTool.sourceImgRecordId@@",
+                "type": "textfield",
+                "control_field": "addImage",
+                "control_value": "true",
+                "description": "@@org.joget.marketplace.FileAddImageTool.element.imageRecordId.desc@@"
+            },
+            {
+                "name": "positionDirectionImg",
+                "label": "@@org.joget.marketplace.FileAddImageTool.position@@",
+                "type": "selectbox",
+                "value": "bottomLeft",
+                "options": [
+                    {
+                        "value": "topLeft",
+                        "label": "@@org.joget.marketplace.FileAddImageTool.topLeft@@"
+                    },
+                    {
+                        "value": "topRight",
+                        "label": "@@org.joget.marketplace.FileAddImageTool.topRight@@"
+                    },
+                    {
+                        "value": "bottomLeft",
+                        "label": "@@org.joget.marketplace.FileAddImageTool.bottomLeft@@"
+                    },
+                    {
+                        "value": "bottomRight",
+                        "label": "@@org.joget.marketplace.FileAddImageTool.bottomRight@@"
+                    }
+                ],
+                "control_field": "addImage",
+                "control_value": "true"
+            },
+            {
+                "name": "sourceImgPadding",
+                "label": "@@org.joget.marketplace.FileAddImageTool.padding@@",
+                "type": "number",
+                "value": "10",
+                "control_field": "addImage",
+                "control_value": "true"
+            },
+            {
+                "name": "sourceImgScale",
+                "label": "@@org.joget.marketplace.FileAddImageTool.sourceImgScale@@",
+                "type": "number",
+                "value": "100",
+                "control_field": "addImage",
+                "control_value": "true"
+            },
+            {
+                "name": "allowCustomImage",
+                "label": "@@org.joget.marketplace.FileAddImageTool.element.allowCustomImage@@",
+                "type": "checkbox",
+                "value": "true",
+                "description": "@@org.joget.marketplace.FileAddImageTool.element.allowCustomImage.desc@@",
+                "options": [
+                    {
+                        "value": "true",
+                        "label": ""
+                    }
+                ],
+                "control_field": "addImage",
+                "control_value": "true"
+            },
+            {
+                "label": "@@org.joget.marketplace.FileAddImageTool.element.textGroup@@",
+                "type": "header"
+            },
+            {
+                "name": "addText",
+                "label": "@@org.joget.marketplace.FileAddImageTool.addText@@",
+                "type": "checkbox",
+                "value": "true",
+                "options": [
+                    {
+                        "value": "true",
+                        "label": ""
+                    }
+                ]
+            },
+            {
+                "name": "text",
+                "label": "@@org.joget.marketplace.FileAddImageTool.text@@",
+                "type": "textfield",
+                "control_field": "addText",
+                "control_value": "true"
+            },
+            {
+                "name": "textFontSize",
+                "label": "@@org.joget.marketplace.FileAddImageTool.textFontSize@@",
+                "type": "number",
+                "value": "12",
+                "control_field": "addText",
+                "control_value": "true"
+            },
+            {
+                "name": "textColor",
+                "label": "@@org.joget.marketplace.FileAddImageTool.textColor@@",
+                "type": "color",
+                "value": "#000000",
+                "control_field": "addText",
+                "control_value": "true"
+            },
+            {
+                "name": "positionDirectionText",
+                "label": "@@org.joget.marketplace.FileAddImageTool.position@@",
+                "type": "selectbox",
+                "value": "bottomRight",
+                "options": [
+                    {
+                        "value": "topLeft",
+                        "label": "@@org.joget.marketplace.FileAddImageTool.topLeft@@"
+                    },
+                    {
+                        "value": "topRight",
+                        "label": "@@org.joget.marketplace.FileAddImageTool.topRight@@"
+                    },
+                    {
+                        "value": "bottomLeft",
+                        "label": "@@org.joget.marketplace.FileAddImageTool.bottomLeft@@"
+                    },
+                    {
+                        "value": "bottomRight",
+                        "label": "@@org.joget.marketplace.FileAddImageTool.bottomRight@@"
+                    }
+                ],
+                "control_field": "addText",
+                "control_value": "true"
+            },
+            {
+                "name": "textPadding",
+                "label": "@@org.joget.marketplace.FileAddImageTool.padding@@",
+                "type": "number",
+                "value": "5",
+                "control_field": "addText",
+                "control_value": "true"
+            }
+        ]
+    }
+]

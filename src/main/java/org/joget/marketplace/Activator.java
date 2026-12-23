@@ -15,6 +15,7 @@ public class Activator implements BundleActivator {
 
         //Register plugin here
         registrationList.add(context.registerService(FileAddImageTool.class.getName(), new FileAddImageTool(), null));
+        registrationList.add(context.registerService(FileStampPreviewElement.class.getName(), new FileStampPreviewElement(), null));
     }
 
     public void stop(BundleContext context) {

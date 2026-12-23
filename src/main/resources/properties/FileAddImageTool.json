@@ -28,6 +28,45 @@
                 "description" : "@@org.joget.marketplace.FileAddImageTool.recordId.desc@@"
             },
             {
+                "name" : "stampSettingsFieldId",
+                "label" : "@@org.joget.marketplace.FileAddImageTool.stampSettingsFieldId@@",
+                "type" : "textfield",
+                "description" : "@@org.joget.marketplace.FileAddImageTool.stampSettingsFieldId.desc@@"
+            },
+            {
+                "label": "@@org.joget.marketplace.FileAddImageTool.outputFile@@",
+                "type": "header"
+            },
+            {
+                "name": "formDefIdOutputFile",
+                "label": "@@org.joget.marketplace.FileAddImageTool.formDefId@@",
+                "type": "selectbox",
+                "required": "True",
+                "options_ajax": "[CONTEXT_PATH]/web/json/console/app[APP_PATH]/forms/options"
+            },
+            {
+                "name" : "outputFileFieldId",
+                "label" : "@@org.joget.marketplace.FileAddImageTool.fieldId@@",
+                "type" : "selectbox",
+                "options_ajax_on_change" : "formDefId:formDefIdOutputFile",
+                "options_ajax" : "[CONTEXT_PATH]/web/json/console/app[APP_PATH]/form/columns/options",
+                "required" : "True"
+            },
+            {
+                "name" : "outputFileRecordId",
+                "label" : "@@org.joget.marketplace.FileAddImageTool.recordId@@",
+                "type" : "textfield",
+                "description" : "@@org.joget.marketplace.FileAddImageTool.recordId.desc@@"
+            }
+        ]
+    },
+    {
+        "title": "@@org.joget.marketplace.FileAddImageTool.stampConfig@@",
+        "control_field": "stampSettingsFieldId",
+        "control_value": "^$",
+        "control_use_regex": "true",
+        "properties": [
+            {
                 "label": "@@org.joget.marketplace.FileAddImageTool.data@@",
                 "type": "header"
             },
@@ -74,6 +113,14 @@
                 "name" : "sourceImgPadding",
                 "label" : "@@org.joget.marketplace.FileAddImageTool.padding@@",
                 "type" : "number",
+                "control_field": "addImage",
+                "control_value": "true"
+            },
+            {
+                "name" : "sourceImgScale",
+                "label" : "@@org.joget.marketplace.FileAddImageTool.sourceImgScale@@",
+                "type" : "number",
+                "value" : "100",
                 "control_field": "addImage",
                 "control_value": "true"
             },
@@ -252,31 +299,6 @@
                 "control_value": "manualPosition",
                 "required" : "True",
                 "value" : "@@org.joget.marketplace.FileAddImageTool.textPositiony.value@@"
-            },
-            {
-                "label": "@@org.joget.marketplace.FileAddImageTool.outputFile@@",
-                "type": "header"
-            },
-            {
-                "name": "formDefIdOutputFile",
-                "label": "@@org.joget.marketplace.FileAddImageTool.formDefId@@",
-                "type": "selectbox",
-                "required": "True",
-                "options_ajax": "[CONTEXT_PATH]/web/json/console/app[APP_PATH]/forms/options"
-            },
-            {
-                "name" : "outputFileFieldId",
-                "label" : "@@org.joget.marketplace.FileAddImageTool.fieldId@@",
-                "type" : "selectbox",
-                "options_ajax_on_change" : "formDefId:formDefIdOutputFile",
-                "options_ajax" : "[CONTEXT_PATH]/web/json/console/app[APP_PATH]/form/columns/options",
-                "required" : "True"
-            },
-            {
-                "name" : "outputFileRecordId",
-                "label" : "@@org.joget.marketplace.FileAddImageTool.recordId@@",
-                "type" : "textfield",
-                "description" : "@@org.joget.marketplace.FileAddImageTool.recordId.desc@@"
             }
         ]
     }
